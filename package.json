@@ -1,0 +1,24 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "Laboratory work 8 - Node.js Base",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon -r dotenv/config index.js dotenv_config_path=.env.development",
+    "build": "node -r dotenv/config index.js dotenv_config_path=.env.production",
+    "deploy": "node -r dotenv/config index.js dotenv_config_path=.env.domain"
+  },
+  "keywords": [
+    "nodejs",
+    "laboratory"
+  ],
+  "author": "Student",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "bcrypt": "^5.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
